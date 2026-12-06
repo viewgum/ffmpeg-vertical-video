@@ -47,6 +47,8 @@ function readme() {
     "size, trim, loop, change speed, set the loudness, add music, and more. Each command comes with what every part of it does.",
     `CI runs all ${total} commands word for word on generated clips and checks what they made with ffprobe and the decoded pixels.`,
     "",
+    `Made by [ViewGum](${VIEWGUM}).`,
+    "",
     "## Convert 16:9 to 9:16",
     "",
     "Crop the middle of the frame:",

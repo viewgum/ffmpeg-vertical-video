@@ -5,6 +5,8 @@ specs of TikTok, YouTube Shorts, Instagram Reels and Facebook Reels, burn captio
 size, trim, loop, change speed, set the loudness, add music, and more. Each command comes with what every part of it does.
 CI runs all 30 commands word for word on generated clips and checks what they made with ffprobe and the decoded pixels.
 
+Made by [ViewGum](https://viewgum.com).
+
 ## Convert 16:9 to 9:16
 
 Crop the middle of the frame:
